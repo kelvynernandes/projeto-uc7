@@ -1,7 +1,15 @@
-const { faker } = require("@faker-js/faker");
+import { faker } from "@faker-js/faker";
 
+function criarUsuario() {
+    return {
+        nome: faker.person.fullName(),
+        email: faker.internet.email(),
+        cidade: faker.location.city()
+    };
+}
 
-console.log(faker.person.firstName());
-console.log(faker.internet.email());
-console.log(faker.phone.number());
-console.log(faker.location.city());
+const usuarios = faker.helpers.multiple(criarUsuario, {
+    count: 5
+});
+
+console.log(usuarios);
