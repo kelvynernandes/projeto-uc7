@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Identidade Falsa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Gerador de identidade falsa</h1>
+    <p class="subtitulo">Dados gerados pelo @faker-js/faker. Este e-mail não recebe mensagens de verdade.</p>
+
+    <section class="cartao">
+      <div class="campo">
+        <span class="rotulo">Nome</span>
+        <span id="nome" class="valor">...</span>
+      </div>
+      <div class="campo">
+        <span class="rotulo">E-mail</span>
+        <span id="email" class="valor">...</span>
+      </div>
+      <div class="campo">
+        <span class="rotulo">Estado</span>
+        <span id="cidade" class="valor">...</span>
+      </div>
+    </section>
+
+    <div class="botoes">
+      <button id="btn-copiar">Copiar e-mail</button>
+      <button id="btn-gerar">Gerar novo</button>
+    </div>
+
+    <p id="aviso" class="aviso"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

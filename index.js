@@ -4,7 +4,7 @@ function criarUsuario() {
     return {
         nome: faker.person.fullName(),
         email: faker.internet.email(),
-        cidade: faker.location.city()
+        cidade: faker.location.state()
     };
 }
 
