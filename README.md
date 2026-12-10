@@ -1,43 +1,52 @@
-
-# Projeto UC7 - Faker.js
+# Projeto UC7 - Gerador de identidade falsa
 
 ## Sobre o projeto
 
-Este projeto apresenta a biblioteca **@faker-js/faker**, utilizada para gerar dados fictícios que simulam informações reais.
+Página web que gera dados fictícios com a biblioteca **@faker-js/faker**. A cada clique, mostra um nome, um e-mail e uma cidade brasileira.
 
-A biblioteca pode gerar diferentes tipos de informações, como nomes, e-mails, endereços, cidades e muito mais.
+Os dados são inventados e o e-mail não recebe mensagens.
+
+## Funcionalidades
+
+- Gerar um novo usuário fictício
+- Copiar o e-mail gerado
+- Sortear cidades de todas as regiões do Brasil
 
 ## Tecnologias utilizadas
 
 - Node.js
-- JavaScript
+- Express
 - @faker-js/faker
+- HTML, CSS e JavaScript
 
-## Instalação
+## Como executar
 
-Para utilizar o projeto, primeiro instale as dependências:
+Instale as dependências:
 
 ```bash
 npm install
 ```
 
-## Como executar
-
-No terminal, execute:
+Inicie o servidor:
 
 ```bash
-node index.js
+node server.js
 ```
 
-## Demonstração
+Acesse no navegador: http://localhost:3000
 
-O projeto utiliza a biblioteca Faker para gerar automaticamente 5 usuários fictícios, cada um contendo:
+## Rota da API
 
-- Nome completo
-- E-mail
-- Cidade
+`GET /usuario` retorna um usuário em JSON com `nome`, `email` e `cidade`.
 
-Os dados são exibidos no terminal e podem ser utilizados como exemplo de dados para testes e desenvolvimento.
+## Estrutura
+
+```
+server.js          # back-end
+public/index.html  # estrutura da página
+public/style.css   # visual
+public/script.js   # interação
+```
 
 ## Documentação oficial
 
